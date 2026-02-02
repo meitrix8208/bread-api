@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bread-api",
+  "main": "src/index.ts",
+  "assets": {
+    "directory": "public"
+  },
+  "compatibility_date": "2025-12-19",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "bread-db",
+      "database_id": "77ed88f9-a1b4-4927-aa2c-7f61c88fb45c"
+    }
+  ]
+}

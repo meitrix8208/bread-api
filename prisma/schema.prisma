@@ -1,0 +1,24 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Bread {
+  id              Int      @id @default(autoincrement())
+  name            String
+  country         String
+  year_created    Int?
+  description     String
+  characteristics String // JSON string array
+  ingredients     String // JSON string array
+  image_url       String
+  created_at      DateTime @default(now())
+  updated_at      DateTime @updatedAt
+
+  @@index([country])
+  @@index([name])
+}
